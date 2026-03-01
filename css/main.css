@@ -1,0 +1,461 @@
+@import url('reset.css');
+
+.header {
+    margin-top: 25px;   
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.container {
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-links {
+    display: flex;
+    color: rgb(63, 63, 63);
+    margin-right: 40%;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+.logo{
+    font-size: 30px;
+    font-weight: 700;
+    font-weight: bold;
+}
+
+.header-links li + li{
+    margin-left: 25px;
+}
+
+
+.header-links .link:hover {
+  color: rgb(88, 177, 0); 
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+}
+
+.cart li + li{
+    margin-left: 25px;
+
+}
+
+.button {
+    color: rgb(252, 252, 252);
+    border-color: rgb(0, 0, 0);
+    padding: 12px 25px;
+    border-radius: 30px;
+    background-color:rgb(75, 75, 75);
+}
+
+.main {
+    margin-top: 40px;
+}
+
+.main-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.main-title {
+    font-size: 60px;
+    font-weight: 600;
+    max-width: 600px;
+}
+
+.main-discription {
+    margin-top: 50px;
+    margin-bottom: 70px;
+    color: gray;
+    max-width: 500px;
+    font-size: 25px;
+}
+
+.main-button {
+    color: white;
+    background-color: rgb(110, 197, 24);
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 20px;
+  
+}
+
+
+.main-2 .container .header-main-2 h1{
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.main-2 .container .header-main-2 p{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 35px;
+    color:  rgb(63, 63, 63);
+}
+
+
+.main-2-img{
+    display: flex;
+    justify-content: center; 
+    margin-top: 80px;
+    gap: 350px;
+}
+
+
+.main-2-discription-header{
+    display: flex;
+    justify-content: center; 
+    gap: 285px;
+    margin-top: 35px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+.main-2-discription .main-2-discription-content{
+    display: flex;
+    justify-content: center; 
+    gap: 150px;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.main-2-discription .main-2-discription-content p{
+    font-size: 22px;
+    color: gray;
+}
+
+
+.main-2-statistic{
+    margin: 0 auto;
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 80px;
+}
+
+
+.main-3{
+    height: 700px;
+    height: 800px;
+}
+
+.main-3 .container .main-flex .main-3-content .main-3-button{
+    color: white;
+    background-color: rgb(110, 197, 24);
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 20px;
+    position: relative;
+    top: 70px; 
+}
+
+
+
+
+.main-3 .container .main-flex .main-3-image{
+    margin-top: 35px;
+}
+
+
+
+.main-3 .container .main-flex .main-3-content .main-3-title{
+
+    font-size: 60px;
+    font-weight: bold;
+
+}
+
+.main-3 .container .main-flex .main-3-content .main-3-discription{
+    margin-top: 35px;
+    font-size: 22px;
+    color: gray;
+}
+
+
+
+
+
+
+
+
+.main-4 .container .main-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-4 .container .main-flex .main-4-button{
+    color: white;
+    background-color: rgb(110, 197, 24);
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 20px;
+    position: relative;
+    top: 70px; 
+}
+
+
+
+
+
+
+
+.main-5{
+    margin-top: 250px;
+    height: 700px;
+}
+
+.main-5 .container .main-5-cards{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+
+.main-5 .container .main-5-cards .main-5-card1{ 
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+  background-color: rgb(250, 250, 250);
+  width: 350px;
+  height: 450px;
+}
+
+.main-5 .container .main-5-cards .main-5-card2{
+
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+  background-color: rgb(250, 250, 250);
+  width: 350px;
+  height: 450px;
+}   
+
+
+
+.main-5 .container .main-5-cards .main-5-card3{ 
+  border-radius: 20px; 
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+  background-color: rgb(250, 250, 250);
+  width: 350px;
+  height: 450px;   
+}
+
+.main-5 .container .main-5-cards .main-5-card1 .img1{
+    width: 250px;
+    height: 250px;
+    display: flex; 
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 20px; 
+}
+
+.main-5 .container .main-5-cards .main-5-card2 .img2{
+    width: 250px;
+    height: 250px;
+    display: flex; 
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 15px;  
+}
+
+.main-5 .container .main-5-cards .main-5-card3 .img3{
+    width: 250px;
+    height: 250px;
+    display: flex; 
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 20px;  
+}
+
+.main-5 .container .main-5-cards h1{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.main-5 .container .main-5-cards p{
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+    color: gray;
+}
+
+
+
+
+.main-5-button{
+  display: block; 
+  width: 200px;
+  margin: 20px auto; 
+  background-color: rgb(110, 197, 24);
+  padding: 15px 40px; 
+  border-radius: 30px;
+  font-size: 20px;
+  text-align: center;
+  color: white; 
+}
+
+
+.main-6{
+    margin-top: 100px;
+    height: 500px;
+}
+
+.main-6 .container .main-6-title{
+    text-align: center;
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.main-6 .container .main-6-discription{
+    text-align: center;
+    font-size: 22px;
+    margin-top: 20px;
+    color: gray;
+}
+
+.main-6 .container .main-6-input{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-6 .container .main-6-input .input{
+    width: 350px;
+    height: 55px;
+    color: rgb(252, 252, 252);
+    padding: 12px 25px;
+    border-radius: 30px;
+    background-color:rgb(248, 248, 248);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); 
+    margin-top: 50px;
+    margin-left: 330px;
+}
+
+.main-6 .container .main-6-input .button-input{
+    color: white;
+    background-color: rgb(110, 197, 24);
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 20px;
+    margin-top: 50px;
+    margin-right: 400px;
+}
+
+footer .footer{
+    height: 500px;
+}
+
+.footer .container .footer-content{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1; 
+}
+
+.footer .container .footer-content .footer-text{
+    margin-top: 100px;
+}
+
+.footer .container .footer-content .footer-text h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.footer .container .footer-content .footer-text p{
+    margin-top: 50px;
+    font-size: 26px;
+}
+
+
+.footer .container .footer-content .footer-title{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    margin-top: 100px;
+}
+
+.footer .container .footer-content .footer-title .footer-title-1{
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    color: black;
+}
+
+.footer .container .footer-content .footer-title .footer-title-2{
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    color: black;
+}
+
+.footer .container .footer-content .footer-title .footer-title-3{
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    color: black;
+}
+
+.footer .container .footer-content .footer-title .footer-title-4{
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    color: black;
+}
+
+.footer .container .footer-content .footer-title ul li{
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: gray;
+}
+
+
+
+
+.footer .container .footer-content .footer-title h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.footer .container .footer-content .footer-title h1 a:hover{
+    color:rgb(110, 197, 24);
+}
+
+
+
+.footer .container .footer-content .footer-text .footer-discription{
+    font-size: 22px;
+    color: gray;
+}
+
+
+.footer-copy{
+    height: 50px;
+    background-image: linear-gradient(to top, rgb(0, 161, 35), rgb(0, 194, 0));
+    background-color: green;
+    text-align: center;
+    font-size: 22px;
+    color: rgb(241, 241, 241);
+    padding-top: 10px; 
+}
+
